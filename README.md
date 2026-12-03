@@ -64,17 +64,27 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GrayMeta provides video quality control, content analysis, and digitization solutions for media companies, archives, and content creators. Their Emmy‑award‑winning SAMMA system automates large‑scale videotape digitization, while Iris QC tools deliver frame‑accurate playback, Dolby Vision validation, and pixel‑level comparison. GrayMeta’s suite helps ensure media integrity, compliance, and efficient workflow across broadcast, streaming, and archival environments.
+GrayMeta offers software applications for video quality control, content analysis, and version comparison, as well as a system for automated videotape digitization. Its products serve media companies, archives, studios, post‑production facilities, and other content creators that need to preserve, validate, and manage video assets throughout the media lifecycle.
 
-**Areas:** Media · Video · QualityControl · Digitization · Archiving
+**Areas:** Video Quality Control · Content Analysis · Version Comparison · Videotape Digitization · Media Preservation · Broadcast · Post‑Production
 
 ## Graymeta on APIs.io
 
 Everything profiled for Graymeta is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/graymeta/](https://apis.io/providers/graymeta/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Graymeta API](https://apis.io/apis/graymeta/graymeta-api/) — Graymeta API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-03); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Graymeta API Rules](https://apis.io/rules/graymeta/graymeta-rules/)
 
 #### Security (1)
 
@@ -93,22 +103,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 7.1** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 27.2** — thin · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.4 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Discoverability | 57.1 |
+| Contract quality | 38.7 |
+| Contract governance | 79.1 |
 | Operational transparency | 4.8 |
 | Developer ergonomics | 4.8 |
 | Access clarity | 8.5 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 17.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
@@ -128,14 +138,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/graymeta/](https://apis.io/providers/graymeta/).
 
